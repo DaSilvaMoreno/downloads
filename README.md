@@ -12,7 +12,7 @@ Playback multitrack para tocar ao vivo. [Conheça o Trakvion](https://sf2studio-
 | Mac com processador Intel | [Trakvion 1.0.0 (.dmg, 257 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-mac-1.0.0/Trakvion-1.0.0-Mac-x64.dmg) |
 | Windows e Android | Em breve |
 
-A versão 1.0.0 é de teste por 7 dias.
+A nova versão, gratuita, sai em breve.
 
 Precisa do macOS 11 ou mais novo (13.4 para a separação e a análise por IA). Na primeira vez, clique com o botão direito no
 app › Abrir › Abrir.
