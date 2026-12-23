@@ -25,6 +25,6 @@ Workstation para teclado ao vivo. [Conheça o SF2 Studio](https://sf2studio-site
 
 ## Pedaleira
 
-Efeitos para guitarra, baixo e violão, grátis e de código aberto. [Ver o código](https://github.com/DaSilvaMoreno/pedaleira)
+Efeitos para guitarra, baixo e violão, grátis e de código aberto. [Conheça a Pedaleira](https://sf2studio-site.pages.dev/pedaleira) · [Ver o código](https://github.com/DaSilvaMoreno/pedaleira)
 
 O instalador ainda não está disponível.
