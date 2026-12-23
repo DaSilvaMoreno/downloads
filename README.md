@@ -10,21 +10,41 @@ Playback multitrack para tocar ao vivo. [Conheça o Trakvion](https://sf2studio-
 |---|---|
 | Mac com Apple Silicon (M1 ou mais novo) | [Trakvion 1.0.1 (.dmg, 254 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-mac-1.0.1/Trakvion-1.0.1-Mac-arm64.dmg) |
 | Mac com processador Intel (em teste) | [Trakvion 1.0.1 (.dmg, 257 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-mac-1.0.1/Trakvion-1.0.1-Mac-x64.dmg) |
-| Windows e Android | Em breve |
+| Windows 10 ou 11, 64 bits (em teste) | [Trakvion 1.0.1 (.msi, 257 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-windows-android-1.0.1/Trakvion-1.0.1-Windows.msi) |
+| Android 8.0 ou mais novo (em teste) | [Trakvion 1.0.1 (.apk, 287 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-windows-android-1.0.1/Trakvion-1.0.1-Android.apk) |
 
 Grátis e de código aberto. [Ver o código](https://github.com/DaSilvaMoreno/trakvion-app)
 
-Precisa do macOS 11 ou mais novo (13.4 para a separação e a análise por IA). Na primeira vez, clique com o botão direito no
+No Mac, precisa do macOS 11 ou mais novo (13.4 para a separação e a análise por IA). Na primeira vez, clique com o botão direito no
 app › Abrir › Abrir.
 
 ## SF2 Studio Workstation
 
 Workstation para teclado ao vivo. [Conheça o SF2 Studio](https://sf2studio-site.pages.dev/)
 
-**Nova versão em breve, para Windows e Mac.** No momento não há instalador para baixar.
+| Sistema | Download |
+|---|---|
+| Windows 10 ou 11, 64 bits: programa e VST3 (em teste) | [SF2 Studio 1.5.3 (.msi, 42 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.3/SF2-Studio-Workstation-1.5.3-Windows.msi) |
+| Android 8.0 ou mais novo (em teste) | [SF2 Studio 1.5.3 (.apk, 49 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.3/SF2-Studio-Workstation-1.5.3-Android.apk) |
+| Mac | Em breve |
+
+Grátis e de código aberto. [Ver o código](https://github.com/DaSilvaMoreno/sf2studio-app)
 
 ## Pedaleira
 
 Efeitos para guitarra, baixo e violão, grátis e de código aberto. [Conheça a Pedaleira](https://sf2studio-site.pages.dev/pedaleira) · [Ver o código](https://github.com/DaSilvaMoreno/pedaleira)
 
-O instalador ainda não está disponível.
+| Sistema | Download |
+|---|---|
+| Windows 10 ou 11, 64 bits: programa e VST3 (em teste) | [Pedaleira 0.1.0 (.zip, 9 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/pedaleira-0.1.0/Pedaleira-0.1.0-Windows.zip) |
+| Android 8.0 ou mais novo, 64 bits (em teste) | [Pedaleira 0.1.0 (.apk, 17 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/pedaleira-0.1.0/Pedaleira-0.1.0-Android.apk) |
+
+O app abre no MUDO: comece com o volume baixo. No Windows, extraia o .zip e abra `Pedaleira.exe`; o `LEIA-ME.txt` explica
+como instalar o plugin.
+
+## Como instalar
+
+- **Windows:** se aparecer "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**.
+- **Android:** baixe o .apk no celular, abra e permita instalar apps do navegador quando o Android pedir.
+
+Encontrou um problema? Abra uma issue no projeto do app.
