@@ -36,15 +36,18 @@ Efeitos para guitarra, baixo e violão, grátis e de código aberto. [Conheça a
 
 | Sistema | Download |
 |---|---|
+| Mac com Intel ou Apple Silicon, macOS 12 ou mais novo: só o programa (em teste) | [Pedaleira 0.1.0 (.dmg, 8 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/pedaleira-mac-0.1.0/Pedaleira-0.1.0-Mac.dmg) |
 | Windows 10 ou 11, 64 bits: programa e VST3 (em teste) | [Pedaleira 0.1.0 (.zip, 9 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/pedaleira-0.1.0/Pedaleira-0.1.0-Windows.zip) |
 | Android 8.0 ou mais novo, 64 bits (em teste) | [Pedaleira 0.1.0 (.apk, 17 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/pedaleira-0.1.0/Pedaleira-0.1.0-Android.apk) |
 
 O app abre no MUDO: comece com o volume baixo. No Windows, extraia o .zip e abra `Pedaleira.exe`; o `LEIA-ME.txt` explica
-como instalar o plugin.
+como instalar o plugin. No Mac, abra o .dmg e arraste a Pedaleira para Aplicativos.
 
 ## Como instalar
 
 - **Windows:** se aparecer "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**.
+- **Mac:** na primeira vez, clique com o botão direito no app › Abrir › Abrir. No macOS 15 ou mais novo, tente abrir e depois vá em
+  Ajustes do Sistema › Privacidade e Segurança › Abrir Mesmo Assim.
 - **Android:** baixe o .apk no celular, abra e permita instalar apps do navegador quando o Android pedir.
 
 Encontrou um problema? Abra uma issue no projeto do app.
