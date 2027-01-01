@@ -26,7 +26,7 @@ Workstation para teclado ao vivo. [Conheça o SF2 Studio](https://sf2studio-site
 |---|---|
 | Windows 10 ou 11, 64 bits: programa e VST3 (em teste) | [SF2 Studio 1.5.3 (.msi, 42 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.3/SF2-Studio-Workstation-1.5.3-Windows.msi) |
 | Android 8.0 ou mais novo (em teste) | [SF2 Studio 1.5.3 (.apk, 49 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.3/SF2-Studio-Workstation-1.5.3-Android.apk) |
-| Mac | Em breve |
+| Mac com Intel ou Apple Silicon, macOS 11 ou mais novo: programa, VST3 e AU (em teste) | [SF2 Studio 1.5.3 (.pkg, 133 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-mac-1.5.3/SF2-Studio-Workstation-1.5.3-Mac.pkg) |
 
 Grátis e de código aberto. [Ver o código](https://github.com/DaSilvaMoreno/sf2studio-app)
 
