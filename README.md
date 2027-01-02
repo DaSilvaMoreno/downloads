@@ -24,8 +24,8 @@ Workstation para teclado ao vivo. [Conheça o SF2 Studio](https://sf2studio-site
 
 | Sistema | Download |
 |---|---|
-| Windows 10 ou 11, 64 bits: programa e VST3 (em teste) | [SF2 Studio 1.5.3 (.msi, 42 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.3/SF2-Studio-Workstation-1.5.3-Windows.msi) |
-| Android 8.0 ou mais novo (em teste) | [SF2 Studio 1.5.3 (.apk, 49 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.3/SF2-Studio-Workstation-1.5.3-Android.apk) |
+| Windows 10 ou 11, 64 bits: programa e VST3 (em teste) | [SF2 Studio 1.5.4 (.msi, 42 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.4/SF2-Studio-Workstation-1.5.4-Windows.msi) |
+| Android 8.0 ou mais novo (em teste) | [SF2 Studio 1.5.4 (.apk, 49 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-1.5.4/SF2-Studio-Workstation-1.5.4-Android.apk) · [novidades](https://github.com/DaSilvaMoreno/downloads/releases/tag/sf2studio-1.5.4) |
 | Mac com Intel ou Apple Silicon, macOS 11 ou mais novo: programa, VST3 e AU (em teste) | [SF2 Studio 1.5.3 (.pkg, 133 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-mac-1.5.3/SF2-Studio-Workstation-1.5.3-Mac.pkg) |
 | iPhone com iOS 15 ou mais novo, fora da App Store (em teste) | [SF2 Studio 1.5.3 (.ipa, 40 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/sf2studio-iphone-1.5.3/SF2-Studio-1.5.3-iPhone.ipa) · [como instalar](https://github.com/DaSilvaMoreno/downloads/releases/tag/sf2studio-iphone-1.5.3) |
 
