@@ -10,8 +10,8 @@ Playback multitrack para tocar ao vivo. [Conheça o Trakvion](https://sf2studio-
 |---|---|
 | Mac com Apple Silicon (M1 ou mais novo) | [Trakvion 1.0.1 (.dmg, 254 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-mac-1.0.1/Trakvion-1.0.1-Mac-arm64.dmg) |
 | Mac com processador Intel (em teste) | [Trakvion 1.0.1 (.dmg, 257 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-mac-1.0.1/Trakvion-1.0.1-Mac-x64.dmg) |
-| Windows 10 ou 11, 64 bits (em teste) | [Trakvion 1.0.1 (.msi, 257 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-windows-android-1.0.1/Trakvion-1.0.1-Windows.msi) |
-| Android 8.0 ou mais novo (em teste) | [Trakvion 1.0.1 (.apk, 287 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-windows-android-1.0.1/Trakvion-1.0.1-Android.apk) |
+| Windows 10 ou 11, 64 bits (em teste) | [Trakvion 1.0.2 (.msi, 257 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-1.0.2/Trakvion-1.0.2-Windows.msi) |
+| Android 8.0 ou mais novo (em teste) | [Trakvion 1.0.2 (.apk, 287 MB)](https://github.com/DaSilvaMoreno/downloads/releases/download/trakvion-1.0.2/Trakvion-1.0.2-Android.apk) · [novidades](https://github.com/DaSilvaMoreno/downloads/releases/tag/trakvion-1.0.2) |
 
 Grátis e de código aberto. [Ver o código](https://github.com/DaSilvaMoreno/trakvion-app)
 
