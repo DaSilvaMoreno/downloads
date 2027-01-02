@@ -4,7 +4,7 @@ Página de download dos programas de música de DaSilvaMoreno.
 
 ## Trakvion
 
-Playback multitrack para tocar ao vivo. [Conheça o Trakvion](https://sf2studio-site.pages.dev/trakvion)
+Playback multitrack para tocar ao vivo. [Conheça o Trakvion](https://aplicativos-matheus.pages.dev/trakvion)
 
 | Sistema | Download |
 |---|---|
@@ -20,7 +20,7 @@ app › Abrir › Abrir.
 
 ## SF2 Studio Workstation
 
-Workstation para teclado ao vivo. [Conheça o SF2 Studio](https://sf2studio-site.pages.dev/)
+Workstation para teclado ao vivo. [Conheça o SF2 Studio](https://aplicativos-matheus.pages.dev/sf2studio)
 
 | Sistema | Download |
 |---|---|
@@ -33,7 +33,7 @@ Grátis e de código aberto. [Ver o código](https://github.com/DaSilvaMoreno/sf
 
 ## Pedaleira
 
-Efeitos para guitarra, baixo e violão, grátis e de código aberto. [Conheça a Pedaleira](https://sf2studio-site.pages.dev/pedaleira) · [Ver o código](https://github.com/DaSilvaMoreno/pedaleira)
+Efeitos para guitarra, baixo e violão, grátis e de código aberto. [Conheça a Pedaleira](https://aplicativos-matheus.pages.dev/pedaleira) · [Ver o código](https://github.com/DaSilvaMoreno/pedaleira)
 
 | Sistema | Download |
 |---|---|
